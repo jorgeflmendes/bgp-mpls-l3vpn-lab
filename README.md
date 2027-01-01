@@ -15,10 +15,10 @@
 </p>
 
 <p align="center">
-  <a href="#what-it-covers">Coverage</a> Â·
-  <a href="#topology">Topology</a> Â·
-  <a href="#quick-start">Quick start</a> Â·
-  <a href="#verification">Verification</a> Â·
+  <a href="#what-it-covers">Coverage</a> ·
+  <a href="#topology">Topology</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#verification">Verification</a> ·
   <a href="#network-labs-series">Series</a>
 </p>
 
